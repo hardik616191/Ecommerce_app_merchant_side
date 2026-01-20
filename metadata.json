@@ -1,0 +1,7 @@
+{
+  "name": "Merchant Pro & Sales Hub",
+  "description": "A comprehensive merchant management system for inventory, sales analytics, and distributor tracking, featuring AI-powered product image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
